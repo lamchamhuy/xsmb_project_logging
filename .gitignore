@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# IDE
+.vscode/
+
+# Test files
+test_storage.json
+test_transform.csv
+
+# Generated data
+full_draws.json
+xsmb_results.csv
